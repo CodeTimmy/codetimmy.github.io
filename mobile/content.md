@@ -1,5 +1,5 @@
 # This is Content!
-Hi...<br>
+Hi...
 **Whats up?**
 ### Kinda cool, right?
 *isn't it?*
