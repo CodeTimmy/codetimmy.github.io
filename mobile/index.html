@@ -8,7 +8,7 @@
   </body>
   <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
   <script>
-    const md = new MarkdownIt({
+    const md = window.markdownit({
       html: true,   // Allow raw HTML tags like <br>, <div>, etc. in your .md
       breaks: true, // (Optional) Convert single newlines to <br>
       linkify: true // (Optional, but often useful) Auto-convert URLs to links
