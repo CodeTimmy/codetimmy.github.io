@@ -778,8 +778,8 @@ async function fetchDiscordStatus() {
 							ActivityDisp.textContent = `Watching ${Activity}`
 						}
 					} else if (type == 4) {
-						const Emoji = data.data.activities[0].emoji.name
-						if (Emoji) {
+						if (data.data.activities[0].emoji.name) {
+							const Emoji = data.data.activities[0].emoji.name
 							if (ActivityState) {
 								ActivityDisp.textContent = `${Emoji} ${ActivityState}`
 							} else {
